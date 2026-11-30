@@ -1,26 +1,22 @@
-# ASX 200 Screener 2026-11-27
+# ASX Screener Summary 2026-11-30 (ASX 200)
 
-Tickers analysed: 195 (5 with no price data: ASK, IFL, NSR, QUB, XYX).
+195 tickers analysed; 5 listed on Data_Issues (ASK.AX, IFL.AX, NSR.AX, QUB.AX, XYX.AX: no price history returned).
 
 ## Top 10 by Composite Score (0-24)
-| Ticker | Company | Sector | Price | P/E | P/B | Graham Score (0-6) | Momentum Score (0-3) | Cash Generation Score (0-6) | Leverage Score (0-6) | DCF Upside % | Composite Score (0-24) |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| NEM | NEWMONT CDI 1:1 [NEM] | Materials | 159.93 | 12.81 | 3.29 | 4 | 3 | 6 | 6 | 0.18 | 19 |
-| SOL | SOUL W.H. FPO [SOL] | Financials | 46.57 | 7.92 | 1.39 | 6 | 3 | 2 | 6 | n/a | 17 |
-| CPU | CPU.AX | Information Technology | 46.94 | n/a | n/a | 2 | 3 | 5 | 6 | n/a | 16 |
-| S32 | SOUTH32 FPO [S32] | Materials | 4.4 | 12.57 | 1.43 | 6 | 1 | 3 | 6 | -0.31 | 16 |
-| RMD | RESMED CDI 10:1 [RMD] | Healthcare | 36.35 | 22.86 | 2.42 | 3 | 2 | 6 | 5 | -0.14 | 16 |
-| WDS | WOODSIDE FPO [WDS] | Energy | 31.34 | 13.22 | 1.16 | 5 | 3 | 2 | 5 | n/a | 15 |
-| NWS | NEWS CORP B VOTING [NWS] | Communication Services | 43.6 | 26.91 | 1.95 | 2 | 2 | 5 | 5 | 1.65 | 14 |
-| YAL | YANCOAL FPO [YAL] | Materials | 5.65 | 25.68 | 0.83 | 5 | 1 | 2 | 6 | n/a | 14 |
-| PRU | PERSEUS FPO [PRU] | Materials | 6.2 | 13.48 | 2.52 | 4 | 3 | 1 | 6 | n/a | 14 |
-| RRL | REGIS FPO [RRL] | Materials | 6.19 | 6.25 | 2.15 | 5 | 1 | 1 | 6 | n/a | 13 |
+| Ticker | Company | Price | P/E | P/B | Graham | vs SMA200 | Composite |
+|---|---|---|---|---|---|---|---|
+| NEM | Newmont CDI | 164.15 | 13.2 | 3.37 | 4 | +4% | 18 |
+| SOL | Soul Patts | 46.97 | 8.0 | 1.40 | 6 | +9% | 17 |
+| CPU | Computershare | 48.09 | 30.4 | 8.56 | 3 | +31% | 17 |
+| S32 | South32 | 4.43 | 12.7 | 1.44 | 6 | -1% | 16 |
+| RMD | ResMed CDI | 36.08 | 22.7 | 2.40 | 3 | +15% | 16 |
+| NWS | News Corp B | 43.93 | 27.1 | 1.96 | 2 | +1% | 15 |
+| WDS | Woodside | 31.53 | 13.3 | 1.17 | 5 | +2% | 15 |
+| ALK | Alkane | 1.74 | 9.7 | 2.13 | 5 | +8% | 14 |
+| PRU | Perseus | 6.53 | 13.9 | 2.65 | 4 | +17% | 14 |
+| AAI | Alcoa CDI | 55.15 | 6.6 | 1.24 | 5 | -28% | 14 |
 
-## Candidates passing all four minimum scores (2)
-| Ticker | Company | Sector | Price | P/E | P/B | Graham Score (0-6) | Momentum Score (0-3) | Cash Generation Score (0-6) | Leverage Score (0-6) | DCF Upside % | Composite Score (0-24) |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| NEM | NEWMONT CDI 1:1 [NEM] | Materials | 159.93 | 12.81 | 3.29 | 4 | 3 | 6 | 6 | 0.18 | 19 |
-| RMD | RESMED CDI 10:1 [RMD] | Healthcare | 36.35 | 22.86 | 2.42 | 3 | 2 | 6 | 5 | -0.14 | 16 |
+## Candidates (pass all four minimum scores)
+NEM (18), CPU (17), RMD (16).
 
-## Data issues
-ASK.AX, IFL.AX, NSR.AX, QUB.AX, XYX.AX: no price history returned.
+Notable: SOL and S32 have the best Graham scores (6/6) with positive margin of safety (+42%, +11%); AAI has +65% margin of safety but trades 28% below its 200-day average.
